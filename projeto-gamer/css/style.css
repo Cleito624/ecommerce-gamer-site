@@ -1,0 +1,43 @@
+body {
+    background-color: #111;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.logo {
+    width: 120px;
+}
+
+.banner {
+    background: url('../img/banner.jpg') center/cover no-repeat;
+    height: 80vh;
+}
+
+.btn-neon {
+    background-color: #00ffcc;
+    color: #000;
+    border: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-neon:hover {
+    box-shadow: 0 0 15px #00ffcc;
+    color: #000;
+}
+
+.text-neon {
+    color: #00ffcc;
+}
+
+.login-box {
+    background-color: #222;
+    width: 350px;
+    box-shadow: 0 0 10px #00ffcc;
+}
+
+@media (max-width: 768px) {
+    .banner {
+        height: 50vh;
+        background-position: top;
+    }
+}
